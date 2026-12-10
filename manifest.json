@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-3",
+  "version": "preview-4",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -57,6 +57,11 @@
       "name": "supplementaries-1.21-3.5.34-neoforge.jar",
       "sha256": "3e82252fcd89b090786e1640f8cf8fac76e3e35f30465849944e7b89ca2f433b",
       "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-3/supplementaries-1.21-3.5.34-neoforge.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-4/unofficial-varied-commodities-restored-neoforge-1.21.1.20261017.jar",
+      "sha256": "9cc999280c6f9879149aa619a9f311473b349690fe0b4269e23725ecc1be9dc7",
+      "name": "unofficial-varied-commodities-restored-neoforge-1.21.1.20261017.jar"
     }
   ]
 }
