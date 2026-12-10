@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-2",
+  "version": "preview-3",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -9,7 +9,54 @@
     {
       "name": "sodium-neoforge-0.6.13+mc1.21.1.jar",
       "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403"
+    },
+    {
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+      "name": "create-1.21.1-6.0.10.jar"
+    },
+    {
+      "sha256": "cd638bb122d7e1afce4f38b1c7da3af99be7b9f523869cfbc15e5347db5f8d9a",
+      "name": "rechiseled-1.2.6-neoforge-mc1.21.jar"
+    },
+    {
+      "sha256": "e76335a75894a88cdb1991c49e7c6955a49c2a89e95207f8c659cd94ad3da87c",
+      "name": "moonlight-1.21.1-3.9.2-neoforge.jar"
+    },
+    {
+      "sha256": "04bf0c80070fdcafd4dfc2f8a259d32ec7abc7c31b7667e00d01d67e77d5c7f0",
+      "name": "supplementaries-1.21.1-4.1.4-neoforge.jar"
     }
   ],
-  "files": []
+  "files": [
+    {
+      "name": "chisel-1.21.1.3.jar",
+      "sha256": "4fffd6bdaf956413ab424dce42a6cec33632f5236752b29af5f47654ad454f89",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-3/chisel-1.21.1.3.jar"
+    },
+    {
+      "name": "ctm-1.21.1.2.jar",
+      "sha256": "0b457aa850f3f06b991c5e8660718f99d5333ed67f25c3f8b023b97d922ecb1e",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-3/ctm-1.21.1.2.jar"
+    },
+    {
+      "name": "kaan-mpm.jar",
+      "sha256": "d0e839b1a7a035a735379b58d08d32ca136a486c7bf04c21234477bcd6876f4c",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-3/kaan-mpm.jar"
+    },
+    {
+      "name": "mimimod-1.21.1-4.3.0-neo.jar",
+      "sha256": "d19fc9ce881aaaad3b1d3ea44c70696487af0c62ab8b4868add64faa275f4600",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-3/mimimod-1.21.1-4.3.0-neo.jar"
+    },
+    {
+      "name": "moonlight-1.21-2.29.33-neoforge.jar",
+      "sha256": "47759081ab26271fed829f17abe1a8aa8ac1a17a111acb3b9255749e35e00f7a",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-3/moonlight-1.21-2.29.33-neoforge.jar"
+    },
+    {
+      "name": "supplementaries-1.21-3.5.34-neoforge.jar",
+      "sha256": "3e82252fcd89b090786e1640f8cf8fac76e3e35f30465849944e7b89ca2f433b",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-3/supplementaries-1.21-3.5.34-neoforge.jar"
+    }
+  ]
 }
