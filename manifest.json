@@ -1,1 +1,15 @@
-{"schema":1,"version":"preview-1","files":[]}
+{
+  "schema": 1,
+  "version": "preview-2",
+  "retired": [
+    {
+      "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
+      "sha256": "f4c48768fe0ec754c896702a5aa553dc717839e3fb49d62a78641ee7fcdfec37"
+    },
+    {
+      "name": "sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403"
+    }
+  ],
+  "files": []
+}
