@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-4",
+  "version": "preview-5",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -62,6 +62,201 @@
       "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-4/unofficial-varied-commodities-restored-neoforge-1.21.1.20261017.jar",
       "sha256": "9cc999280c6f9879149aa619a9f311473b349690fe0b4269e23725ecc1be9dc7",
       "name": "unofficial-varied-commodities-restored-neoforge-1.21.1.20261017.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/AllTheHeads-v21.1.2-mc1.21.1-NeoForge.jar",
+      "sha256": "1a02f63de462465d4dbf5f6c0be19a04095a32f09d1c22f9f907967632d75f3c",
+      "name": "AllTheHeads-v21.1.2-mc1.21.1-NeoForge.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/architectury-13.0.12-neoforge.jar",
+      "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
+      "name": "architectury-13.0.12-neoforge.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/athena-neoforge-1.21.1-4.0.6.jar",
+      "sha256": "43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5",
+      "name": "athena-neoforge-1.21.1-4.0.6.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/bibliocraft-1.21.1-1.6.6.jar",
+      "sha256": "a51a8f91b77fe8afcad2335676b110d33eee3b8c7223b65ebf2b939adc515779",
+      "name": "bibliocraft-1.21.1-1.6.6.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/chatbubbles-1.1.0.jar",
+      "sha256": "bd95290c04b25d5ad8aa470254b0f394ab715a177080a3cc4a81702525d3d8e3",
+      "name": "chatbubbles-1.1.0.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/chipped-neoforge-1.21.1-4.0.2.jar",
+      "sha256": "18ac6fd6b30db4922ccc6ee8bea5b113f69587505b7529834f37ace506427291",
+      "name": "chipped-neoforge-1.21.1-4.0.2.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+      "sha256": "a7ca317e1ab47584c53e2071d24deece79ef0886b1ffb820d58d1e104508dd11",
+      "name": "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar",
+      "sha256": "6c28d87b215fc1191488194188ec8a39dd908ae7d2d887b7c9d7d463be0a162c",
+      "name": "CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/CustomPlayerModels-1.21-0.6.27a.jar",
+      "sha256": "b5d3a473998648eefdf646e10a48af95dac57add0df681ca4407e83c716d6c84",
+      "name": "CustomPlayerModels-1.21-0.6.27a.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/decocraft-3.0.6-1.21.1-neoforge.jar",
+      "sha256": "edbfe7a327670f0fb93a1883469c53de389bf261878bdd256c6f0a9a6639e719",
+      "name": "decocraft-3.0.6-1.21.1-neoforge.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/FarmersDelight-1.21.1-1.3.4.jar",
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "name": "FarmersDelight-1.21.1-1.3.4.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/FramedBlocks-10.6.3.jar",
+      "sha256": "4c2d7de3bee56eb2d0e4e336734c7fc15fcbeb4f20cfc320e747722386f61b66",
+      "name": "FramedBlocks-10.6.3.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/framework-neoforge-1.21.1-0.13.11-signed.jar",
+      "sha256": "429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5",
+      "name": "framework-neoforge-1.21.1-0.13.11-signed.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/fusion-1.3.16-neoforge-mc1.21.1.jar",
+      "sha256": "29920a6838f4f942947d208349480d7f5737f9fac6411c6eac5f3e824a438048",
+      "name": "fusion-1.3.16-neoforge-mc1.21.1.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/healthindicatortxf-1.21.1-1.3.12-neoforge.jar",
+      "sha256": "cb07ce498ef30684f7fb92054aab2653e6ea456b5ae205a22fec25a4eea2b9ce",
+      "name": "healthindicatortxf-1.21.1-1.3.12-neoforge.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/ItemPhysic_NEOFORGE_v1.8.17_mc1.21.1.jar",
+      "sha256": "71e6085c5a31fa4c5dce3908ce41a7f896c6a67f122fa062a5913971d02d0ac9",
+      "name": "ItemPhysic_NEOFORGE_v1.8.17_mc1.21.1.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+      "name": "Jade-1.21.1-NeoForge-15.10.6.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/ldlib2-neoforge-1.21.1-2.2.49-all.jar",
+      "sha256": "0c8651b2bb521be72f49697962c825d556245234bee4cd3e5453b998515a24d2",
+      "name": "ldlib2-neoforge-1.21.1-2.2.49-all.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/letsdo-foundation-neoforge-1.1.0.jar",
+      "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
+      "name": "letsdo-foundation-neoforge-1.1.0.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/letsdo-vinery-neoforge-1.5.6.jar",
+      "sha256": "7e5e4e901a599a499bd510490ec12e72e8547e53b61790778fa7848852c451ec",
+      "name": "letsdo-vinery-neoforge-1.5.6.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/LittleTiles_BETA_v1.6.0-pre242_mc1.21.1.jar",
+      "sha256": "000fce6dcae2cdf2f542c4db31ab7f122c8ef9b2b353514108cdd9cd036696e7",
+      "name": "LittleTiles_BETA_v1.6.0-pre242_mc1.21.1.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/MalisisCoreRevived-1.21.1-1.0.0-NeoForge.jar",
+      "sha256": "96512d9bcbaa90bf4753dc4b09994b69c22b22a447cc8c1bc8ab4dcb3d84df57",
+      "name": "MalisisCoreRevived-1.21.1-1.0.0-NeoForge.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/MalisisDoorsRevived-1.21.1-1.0.0-NeoForge.jar",
+      "sha256": "68b5c15eef05880b1da8058c615cd539b22786e4b7fe6ac5f7fc61de807b258f",
+      "name": "MalisisDoorsRevived-1.21.1-1.0.0-NeoForge.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/mannequins-3.0.0-rc.1.jar",
+      "sha256": "e89947097ce5a3a94b91b6d2f664257210f9b4195a31c0f8dce6755e023093a5",
+      "name": "mannequins-3.0.0-rc.1.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
+      "sha256": "e4b0e5a5b67decc2285e71f017fb4f60284796fa0838de3edeaf6b7cb0395735",
+      "name": "mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/musicboxradio-1.21.1-neoforge-1.2.1.jar",
+      "sha256": "cffa9dcbb0281fc7cf0478d4245e7a769eff9d26976736b5e454c444beb4cac4",
+      "name": "musicboxradio-1.21.1-neoforge-1.2.1.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/neolympus-core-0.1.0-SNAPSHOT.jar",
+      "sha256": "97bef53c37dc78cc64476efcac32ecc4cd6cf97197358db078df6d204596cbec",
+      "name": "neolympus-core-0.1.0-SNAPSHOT.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/openblocks-unofficial-1.21.1-1.0.0-unofficial.jar",
+      "sha256": "76bea5b3f58580fc2ec18342d611635ac6ae1cba618d530cddac64802de0c676",
+      "name": "openblocks-unofficial-1.21.1-1.0.0-unofficial.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/openmods-unofficial-1.21.1-1.0.0-unofficial.jar",
+      "sha256": "c97585d461c287c4892360b25013ec45d7bd5bd9945fc58df2a0221b71e553ff",
+      "name": "openmods-unofficial-1.21.1-1.0.0-unofficial.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/ParCool-1.21.1-4.0.2.0.jar",
+      "sha256": "82363025dff28359d740c19457b37ce80fd142a1ebc75df96cd85e2dc12c05ef",
+      "name": "ParCool-1.21.1-4.0.2.0.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "sha256": "cb02de7e1d4a133746ec7b43a64eddc2cb621122cdc49e134a15272f456c31f2",
+      "name": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/refurbished_furniture-neoforge-1.21.1-1.0.22-signed.jar",
+      "sha256": "953a7840261eb79959769a97caa60cba2ee141700a4cbe208825268327136bdf",
+      "name": "refurbished_furniture-neoforge-1.21.1-1.0.22-signed.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
+      "name": "resourcefullib-neoforge-1.21-3.0.12.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/RideEverything-1.8-1.21.1.jar",
+      "sha256": "fdf98292f2bf148d1187da98e06e2527b5440396c0f085f6dc019bdcf0cc7ac2",
+      "name": "RideEverything-1.8-1.21.1.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "sha256": "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b",
+      "name": "supermartijn642configlib-1.1.8-neoforge-mc1.21.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+      "sha256": "3d3edbae6ccef1272a09bfe3d05c10afc4841ab74ab3455cc3a2ef60c8608c54",
+      "name": "supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/tacz-neoforge-1.21.1-1.2.0.jar",
+      "sha256": "b01384895b51a32e65ae9e2de6b99fa92b2f9285c2dafcac2112932fc93bff21",
+      "name": "tacz-neoforge-1.21.1-1.2.0.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/voicechat-neoforge-1.21.1-2.6.27.jar",
+      "sha256": "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df",
+      "name": "voicechat-neoforge-1.21.1-2.6.27.jar"
+    },
+    {
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/webgui-neoforge-2.8.0.jar",
+      "sha256": "805cd6fe3e21182ec84fee1d2c8f81dc1167ed722743b47fec064b367eaed8a5",
+      "name": "webgui-neoforge-2.8.0.jar"
     }
   ]
 }
