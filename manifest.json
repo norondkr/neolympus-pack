@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-6",
+  "version": "preview-7",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -29,6 +29,10 @@
     {
       "name": "sodium-neoforge-0.6.13+mc1.21.1.jar",
       "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403"
+    },
+    {
+      "name": "sodium-neoforge-0.8.12+mc1.21.1.jar",
+      "sha256": "2f9e69ec9521e657100ef83b3bdf3f18dba6078d57f9853722d7643a577b2266"
     }
   ],
   "files": [
@@ -283,11 +287,6 @@
       "name": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0+mc1.21.1.jar",
       "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a"
-    },
-    {
-      "name": "sodium-neoforge-0.8.12+mc1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/S3DUMfBo/sodium-neoforge-0.8.12+mc1.21.1.jar",
-      "sha256": "2f9e69ec9521e657100ef83b3bdf3f18dba6078d57f9853722d7643a577b2266"
     }
   ]
 }
