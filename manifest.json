@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-8",
+  "version": "preview-9",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -37,6 +37,10 @@
     {
       "sha256": "97bef53c37dc78cc64476efcac32ecc4cd6cf97197358db078df6d204596cbec",
       "name": "neolympus-core-0.1.0-SNAPSHOT.jar"
+    },
+    {
+      "name": "ParCool-1.21.1-4.0.2.0.jar",
+      "sha256": "82363025dff28359d740c19457b37ce80fd142a1ebc75df96cd85e2dc12c05ef"
     }
   ],
   "files": [
@@ -221,9 +225,9 @@
       "name": "openmods-unofficial-1.21.1-1.0.0-unofficial.jar"
     },
     {
-      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/ParCool-1.21.1-4.0.2.0.jar",
-      "sha256": "82363025dff28359d740c19457b37ce80fd142a1ebc75df96cd85e2dc12c05ef",
-      "name": "ParCool-1.21.1-4.0.2.0.jar"
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-9/smartmovingreborn-neoforge-1.0.3-1.21.1.jar",
+      "sha256": "f425c75be27f283bab1c22394ac0a4016795a642b8590b21546eb46e9f04ccb4",
+      "name": "smartmovingreborn-neoforge-1.0.3-1.21.1.jar"
     },
     {
       "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
