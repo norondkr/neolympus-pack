@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-9",
+  "version": "preview-10",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -41,6 +41,10 @@
     {
       "name": "ParCool-1.21.1-4.0.2.0.jar",
       "sha256": "82363025dff28359d740c19457b37ce80fd142a1ebc75df96cd85e2dc12c05ef"
+    },
+    {
+      "name": "CustomPlayerModels-1.21-0.6.27a.jar",
+      "sha256": "b5d3a473998648eefdf646e10a48af95dac57add0df681ca4407e83c716d6c84"
     }
   ],
   "files": [
@@ -118,11 +122,6 @@
       "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar",
       "sha256": "6c28d87b215fc1191488194188ec8a39dd908ae7d2d887b7c9d7d463be0a162c",
       "name": "CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar"
-    },
-    {
-      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/CustomPlayerModels-1.21-0.6.27a.jar",
-      "sha256": "b5d3a473998648eefdf646e10a48af95dac57add0df681ca4407e83c716d6c84",
-      "name": "CustomPlayerModels-1.21-0.6.27a.jar"
     },
     {
       "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/decocraft-3.0.6-1.21.1-neoforge.jar",
