@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-7",
+  "version": "preview-8",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -33,6 +33,10 @@
     {
       "name": "sodium-neoforge-0.8.12+mc1.21.1.jar",
       "sha256": "2f9e69ec9521e657100ef83b3bdf3f18dba6078d57f9853722d7643a577b2266"
+    },
+    {
+      "sha256": "97bef53c37dc78cc64476efcac32ecc4cd6cf97197358db078df6d204596cbec",
+      "name": "neolympus-core-0.1.0-SNAPSHOT.jar"
     }
   ],
   "files": [
@@ -202,9 +206,9 @@
       "name": "musicboxradio-1.21.1-neoforge-1.2.1.jar"
     },
     {
-      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/neolympus-core-0.1.0-SNAPSHOT.jar",
-      "sha256": "97bef53c37dc78cc64476efcac32ecc4cd6cf97197358db078df6d204596cbec",
-      "name": "neolympus-core-0.1.0-SNAPSHOT.jar"
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-8/neolympus-core-0.1.0-SNAPSHOT-client.jar",
+      "sha256": "bb31e775bffefba611f6c000232391f16f8d5cfa1d6af5ea39a5f99bb18d0ad0",
+      "name": "neolympus-core-0.1.0-SNAPSHOT-client.jar"
     },
     {
       "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-5/openblocks-unofficial-1.21.1-1.0.0-unofficial.jar",
