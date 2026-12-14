@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-12",
+  "version": "preview-13",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -294,6 +294,45 @@
       "name": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0+mc1.21.1.jar",
       "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a"
+    }
+  ],
+  "addonFiles": [
+    {
+      "name": "craftedcore-5.8.2.jar",
+      "url": "https://cdn.modrinth.com/data/Dg7PHdkJ/versions/i3N5JzAi/craftedcore-5.8.2.jar",
+      "sha256": "6bbfe3c0a7c286ca2c34388e3b749d93924a68dd1e89f15c1da47695245f41ed"
+    },
+    {
+      "name": "geckolib-neoforge-1.21.1-4.9.4.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/nxAPSFAR/geckolib-neoforge-1.21.1-4.9.4.jar",
+      "sha256": "5f5d93386b6a660439a77c5cfda67b47a957864a3a6462a015bcc8402bfbb5b3"
+    },
+    {
+      "name": "walkers-5.8.13.jar",
+      "url": "https://cdn.modrinth.com/data/Sr1HeD8z/versions/k5PBmBwF/walkers-5.8.13.jar",
+      "sha256": "4485e76bf5763c530921a0abfbe8385fbd8b5bd606d4d9693e73c36d64b3d3bd"
+    },
+    {
+      "name": "Style-Integration-1.0.8.jar",
+      "url": "https://mediafilez.forgecdn.net/files/9831/672/Style-Integration-1.0.8.jar",
+      "sha256": "2bd168e35de655b92a06927e9b0e28ef85926197b2c42b89fe2276672d03b877"
+    }
+  ],
+  "resourcePacks": [
+    {
+      "name": "corvus_addon_2.zip",
+      "url": "https://cdn.modrinth.com/data/UVHRJMTW/versions/S7KSH1as/corvus_addon_2.zip",
+      "sha256": "62c8576af68f683bbeb80852b27d96a15b9dd4e2d504b67be31228999f81be0e"
+    },
+    {
+      "name": "Skeleton Parts 1.0 Pack.zip",
+      "url": "https://cdn.modrinth.com/data/7BQN2N3t/versions/ldhFICoJ/Skeleton%20Parts%201.0%20Pack.zip",
+      "sha256": "d4a4a5f47c856e8ae16e4ae3ec0caa2103dd803275274a4817362f4fa28fdba5"
+    },
+    {
+      "name": "MPM_Addon_V0.4.0b.zip",
+      "url": "https://cdn.modrinth.com/data/aM4MdtkG/versions/9qZBt6yo/MPM_Addon_V0.4.0b.zip",
+      "sha256": "0bb97eaf07eff5de69708d36fc63f5d37389c55cc5d921f87ce182c89d0bdbac"
     }
   ]
 }
