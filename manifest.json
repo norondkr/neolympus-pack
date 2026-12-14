@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-11",
+  "version": "preview-12",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -209,8 +209,8 @@
       "name": "musicboxradio-1.21.1-neoforge-1.2.1.jar"
     },
     {
-      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-11/neolympus-core-0.1.0-SNAPSHOT-client.jar",
-      "sha256": "eb2b0ee05c1bfd0e864beaf9131b365d47f6487799c74af320b332853aee11aa",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-12/neolympus-core-0.1.0-SNAPSHOT-client.jar",
+      "sha256": "e844aa1b86b84d789996d75c7951d86b6733d2c6cc5b6e469fef85176491e060",
       "name": "neolympus-core-0.1.0-SNAPSHOT-client.jar"
     },
     {
