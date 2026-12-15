@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-16",
+  "version": "preview-17",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -209,8 +209,8 @@
       "name": "musicboxradio-1.21.1-neoforge-1.2.1.jar"
     },
     {
-      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-16/neolympus-core-0.1.0-SNAPSHOT-client.jar",
-      "sha256": "f6dad1c88acf6d4c9fa8d7fde30f38f3960e114169765f684ef734a50655e2b7",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-17/neolympus-core-0.1.0-SNAPSHOT-client.jar",
+      "sha256": "6bd9cf6936f6bb2757dcba0217ef8fd6d6ed80b1671c5147d24099aae31e2504",
       "name": "neolympus-core-0.1.0-SNAPSHOT-client.jar"
     },
     {
@@ -294,6 +294,11 @@
       "name": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0+mc1.21.1.jar",
       "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a"
+    },
+    {
+      "name": "dreamdisplays-neoforge-1.21.1-1.10.12.jar",
+      "url": "https://cdn.modrinth.com/data/4IIKQyBu/versions/bEo6sWFL/dreamdisplays-neoforge-1.21.1-1.10.12.jar",
+      "sha256": "b5553784549bc149d4d3cdbb2ec67d10f3ba89fd5faeaa051fafab0ded227a96"
     }
   ],
   "addonFiles": [
