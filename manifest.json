@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-15",
+  "version": "preview-16",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -209,8 +209,8 @@
       "name": "musicboxradio-1.21.1-neoforge-1.2.1.jar"
     },
     {
-      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-15/neolympus-core-0.1.0-SNAPSHOT-client.jar",
-      "sha256": "56e8663ab25596bf5534917ad795d8b5193b1079c8dc54c5cba03ed6cbd7a834",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-16/neolympus-core-0.1.0-SNAPSHOT-client.jar",
+      "sha256": "f6dad1c88acf6d4c9fa8d7fde30f38f3960e114169765f684ef734a50655e2b7",
       "name": "neolympus-core-0.1.0-SNAPSHOT-client.jar"
     },
     {
@@ -316,6 +316,11 @@
       "name": "Style-Integration-1.0.8.jar",
       "url": "https://mediafilez.forgecdn.net/files/9831/672/Style-Integration-1.0.8.jar",
       "sha256": "2bd168e35de655b92a06927e9b0e28ef85926197b2c42b89fe2276672d03b877"
+    },
+    {
+      "url": "https://mediafilez.forgecdn.net/files/9081/642/mediaframes-1.0.1.jar",
+      "sha256": "061ae3feeea0a022b5ab05a3f7d99d13d0c94b0bab9bb97eda8680de0657b23b",
+      "name": "mediaframes-1.0.1.jar"
     }
   ],
   "resourcePacks": [
