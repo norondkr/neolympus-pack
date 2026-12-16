@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-17",
+  "version": "preview-18",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -299,6 +299,16 @@
       "name": "dreamdisplays-neoforge-1.21.1-1.10.12.jar",
       "url": "https://cdn.modrinth.com/data/4IIKQyBu/versions/bEo6sWFL/dreamdisplays-neoforge-1.21.1-1.10.12.jar",
       "sha256": "b5553784549bc149d4d3cdbb2ec67d10f3ba89fd5faeaa051fafab0ded227a96"
+    },
+    {
+      "name": "entity_model_features-3.3.16-1.21-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/aGnXZLgh/entity_model_features-3.3.16-1.21-neoforge.jar",
+      "sha256": "6659abb43eb0ffd48c94768844330aa64e0e5794f8d4253db62a9f9bede08156"
+    },
+    {
+      "name": "entity_texture_features-7.2.10-1.21-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/KzRgQ9YJ/entity_texture_features-7.2.10-1.21-neoforge.jar",
+      "sha256": "815422e8a1bea04cd3c9e0ed8ca007e7f2b8b2f453de33056b5fc147243b4b83"
     }
   ],
   "addonFiles": [
@@ -326,6 +336,11 @@
       "url": "https://mediafilez.forgecdn.net/files/9081/642/mediaframes-1.0.1.jar",
       "sha256": "061ae3feeea0a022b5ab05a3f7d99d13d0c94b0bab9bb97eda8680de0657b23b",
       "name": "mediaframes-1.0.1.jar"
+    },
+    {
+      "name": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "sha256": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43"
     }
   ],
   "resourcePacks": [
@@ -343,6 +358,11 @@
       "name": "MPM_Addon_V0.4.0b.zip",
       "url": "https://cdn.modrinth.com/data/aM4MdtkG/versions/9qZBt6yo/MPM_Addon_V0.4.0b.zip",
       "sha256": "0bb97eaf07eff5de69708d36fc63f5d37389c55cc5d921f87ce182c89d0bdbac"
+    },
+    {
+      "name": "Better_Animations.zip",
+      "url": "https://cdn.modrinth.com/data/TghJ0CEU/versions/hXMHVzN1/Better_Animations.zip",
+      "sha256": "4726429fd8200b086821cdc1a45f3335a7d1d8e486effc4add147a3871f1f8c8"
     }
   ]
 }
