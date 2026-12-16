@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-18",
+  "version": "preview-19",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -341,6 +341,11 @@
       "name": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
       "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
       "sha256": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43"
+    },
+    {
+      "name": "NeoLympus-MPM.jar",
+      "sha256": "30f1db78139ad4a5aee72c5e71b0267732464055a243670660ccc696f2a8bad3",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-19/NeoLympus-MPM.jar"
     }
   ],
   "resourcePacks": [
