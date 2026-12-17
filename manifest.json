@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-25",
+  "version": "preview-26",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -45,6 +45,10 @@
     {
       "name": "CustomPlayerModels-1.21-0.6.27a.jar",
       "sha256": "b5d3a473998648eefdf646e10a48af95dac57add0df681ca4407e83c716d6c84"
+    },
+    {
+      "name": "entity_model_features-3.3.16-1.21-neoforge.jar",
+      "sha256": "6659abb43eb0ffd48c94768844330aa64e0e5794f8d4253db62a9f9bede08156"
     }
   ],
   "files": [
@@ -301,9 +305,9 @@
       "sha256": "b5553784549bc149d4d3cdbb2ec67d10f3ba89fd5faeaa051fafab0ded227a96"
     },
     {
-      "name": "entity_model_features-3.3.16-1.21-neoforge.jar",
-      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/aGnXZLgh/entity_model_features-3.3.16-1.21-neoforge.jar",
-      "sha256": "6659abb43eb0ffd48c94768844330aa64e0e5794f8d4253db62a9f9bede08156"
+      "name": "entity_model_features_1.21-neoforge-3.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/X2O4Wo1f/entity_model_features_1.21-neoforge-3.1.1.jar",
+      "sha256": "20d9bb3b615a70fd23cf31fc83b40a9b1d4e667789d3448ee723dcfc77ac1604"
     },
     {
       "name": "entity_texture_features-7.2.10-1.21-neoforge.jar",
