@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "preview-26",
+  "version": "preview-27",
   "retired": [
     {
       "name": "iris-neoforge-1.8.8+mc1.21.1.jar",
@@ -49,6 +49,10 @@
     {
       "name": "entity_model_features-3.3.16-1.21-neoforge.jar",
       "sha256": "6659abb43eb0ffd48c94768844330aa64e0e5794f8d4253db62a9f9bede08156"
+    },
+    {
+      "name": "entity_texture_features-7.2.10-1.21-neoforge.jar",
+      "sha256": "815422e8a1bea04cd3c9e0ed8ca007e7f2b8b2f453de33056b5fc147243b4b83"
     }
   ],
   "files": [
@@ -213,8 +217,8 @@
       "name": "musicboxradio-1.21.1-neoforge-1.2.1.jar"
     },
     {
-      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-25/neolympus-core-0.1.0-SNAPSHOT-client.jar",
-      "sha256": "ec74d7ceb65505589c0f083dbc8754fccca1b2e49958a66ca446083ab775afa9",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-27/neolympus-core-0.1.0-SNAPSHOT-client.jar",
+      "sha256": "d802f6e385c7530ab90c8c3645fa92fce647dd9430903012b4f840286799f17a",
       "name": "neolympus-core-0.1.0-SNAPSHOT-client.jar"
     },
     {
@@ -310,9 +314,9 @@
       "sha256": "20d9bb3b615a70fd23cf31fc83b40a9b1d4e667789d3448ee723dcfc77ac1604"
     },
     {
-      "name": "entity_texture_features-7.2.10-1.21-neoforge.jar",
-      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/KzRgQ9YJ/entity_texture_features-7.2.10-1.21-neoforge.jar",
-      "sha256": "815422e8a1bea04cd3c9e0ed8ca007e7f2b8b2f453de33056b5fc147243b4b83"
+      "name": "entity_texture_features_1.21-neoforge-7.1.jar",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/YEMROAHv/entity_texture_features_1.21-neoforge-7.1.jar",
+      "sha256": "b2e396543c678b8378a2d5557a0cd3d24790364bff7e96edaf17921112d6176b"
     }
   ],
   "addonFiles": [
@@ -348,8 +352,8 @@
     },
     {
       "name": "NeoLympus-MPM.jar",
-      "sha256": "497710f3763c86c0644a52df6ca891d96529f9ce1730c3ffeb135370f644a9cf",
-      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-25/NeoLympus-MPM.jar"
+      "sha256": "d6b454a0dc6dad2e6d619b6b0421e2d5f91bad9deccc6d8bd16a154bcfc52c6c",
+      "url": "https://github.com/norondkr/neolympus-pack/releases/download/preview-27/NeoLympus-MPM.jar"
     }
   ],
   "resourcePacks": [
